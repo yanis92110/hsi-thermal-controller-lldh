@@ -1,0 +1,211 @@
+{
+  "variables": [
+    {
+      "id": 1,
+      "name": "sensor_temp_z0",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 1200,
+      "default": 250,
+      "description": "Raw sensor temperature zone 0 in 0.1 C [0..1200]"
+    },
+    {
+      "id": 2,
+      "name": "sensor_temp_z1",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 1200,
+      "default": 250,
+      "description": "Raw sensor temperature zone 1 in 0.1 C [0..1200]"
+    },
+    {
+      "id": 3,
+      "name": "sensor_temp_z2",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 1200,
+      "default": 250,
+      "description": "Raw sensor temperature zone 2 in 0.1 C [0..1200]"
+    },
+    {
+      "id": 4,
+      "name": "sensor_temp_z3",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 1200,
+      "default": 250,
+      "description": "Raw sensor temperature zone 3 in 0.1 C [0..1200]"
+    },
+    {
+      "id": 5,
+      "name": "filtered_temp_z0",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 1200,
+      "default": 250,
+      "description": "Filtered temperature (moving average) zone 0 in 0.1 C [0..1200]"
+    },
+    {
+      "id": 6,
+      "name": "filtered_temp_z1",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 1200,
+      "default": 250,
+      "description": "Filtered temperature (moving average) zone 1 in 0.1 C [0..1200]"
+    },
+    {
+      "id": 7,
+      "name": "filtered_temp_z2",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 1200,
+      "default": 250,
+      "description": "Filtered temperature (moving average) zone 2 in 0.1 C [0..1200]"
+    },
+    {
+      "id": 8,
+      "name": "filtered_temp_z3",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 1200,
+      "default": 250,
+      "description": "Filtered temperature (moving average) zone 3 in 0.1 C [0..1200]"
+    },
+    {
+      "id": 9,
+      "name": "fan_pwm_z0",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 1000,
+      "default": 100,
+      "description": "Fan PWM duty cycle command zone 0 in 0.1 % [0..1000]"
+    },
+    {
+      "id": 10,
+      "name": "fan_pwm_z1",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 1000,
+      "default": 100,
+      "description": "Fan PWM duty cycle command zone 1 in 0.1 % [0..1000]"
+    },
+    {
+      "id": 11,
+      "name": "fan_pwm_z2",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 1000,
+      "default": 100,
+      "description": "Fan PWM duty cycle command zone 2 in 0.1 % [0..1000]"
+    },
+    {
+      "id": 12,
+      "name": "fan_pwm_z3",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 1000,
+      "default": 100,
+      "description": "Fan PWM duty cycle command zone 3 in 0.1 % [0..1000]"
+    },
+    {
+      "id": 13,
+      "name": "fsm_state_z0",
+      "type": "uint8_t",
+      "min": 0,
+      "max": 4,
+      "default": 0,
+      "description": "FSM state zone 0 (0:INIT, 1:NOMINAL, 2:HARMONIZE, 3:DEGRADED, 4:EMERGENCY)"
+    },
+    {
+      "id": 14,
+      "name": "fsm_state_z1",
+      "type": "uint8_t",
+      "min": 0,
+      "max": 4,
+      "default": 0,
+      "description": "FSM state zone 1 (0:INIT, 1:NOMINAL, 2:HARMONIZE, 3:DEGRADED, 4:EMERGENCY)"
+    },
+    {
+      "id": 15,
+      "name": "fsm_state_z2",
+      "type": "uint8_t",
+      "min": 0,
+      "max": 4,
+      "default": 0,
+      "description": "FSM state zone 2 (0:INIT, 1:NOMINAL, 2:HARMONIZE, 3:DEGRADED, 4:EMERGENCY)"
+    },
+    {
+      "id": 16,
+      "name": "fsm_state_z3",
+      "type": "uint8_t",
+      "min": 0,
+      "max": 4,
+      "default": 0,
+      "description": "FSM state zone 3 (0:INIT, 1:NOMINAL, 2:HARMONIZE, 3:DEGRADED, 4:EMERGENCY)"
+    },
+    {
+      "id": 17,
+      "name": "target_temp",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 1200,
+      "default": 350,
+      "description": "PI controller target temperature in 0.1 C (default 350 = 35.0 C)"
+    },
+    {
+      "id": 18,
+      "name": "kp_gain",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 10000,
+      "default": 250,
+      "description": "PI proportional gain Kp in 0.01 (default 250 = 2.50)"
+    },
+    {
+      "id": 19,
+      "name": "ki_gain",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 10000,
+      "default": 5,
+      "description": "PI integral gain Ki in 0.01 (default 5 = 0.05)"
+    },
+    {
+      "id": 20,
+      "name": "harmonize_gain",
+      "type": "uint16_t",
+      "min": 0,
+      "max": 10000,
+      "default": 300,
+      "description": "Inter-zone thermal harmonization gain in 0.01 (default 300 = 3.00)"
+    },
+    {
+      "id": 21,
+      "name": "alarm_reset_requested",
+      "type": "uint8_t",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "description": "Alarm reset request flag received over UART0 (CMD_RESET_ALARM 0x55)"
+    },
+    {
+      "id": 22,
+      "name": "bounds_error_count",
+      "type": "uint32_t",
+      "min": 0,
+      "max": 4294967295,
+      "default": 0,
+      "description": "Counter of rejected out-of-bounds writes to shared memory"
+    },
+    {
+      "id": 23,
+      "name": "dropped_logs",
+      "type": "uint32_t",
+      "min": 0,
+      "max": 4294967295,
+      "default": 0,
+      "description": "Counter of overwritten logs in the UDP Ring Buffer (capacity 16)"
+    }
+  ]
+}
